@@ -263,7 +263,8 @@ export function PersonalizaTusIdeasBespokeHome({
         <Henry
           id="inicio"
           enablePixelCursor={false}
-          greeting="Hola, somos Personaliza."
+          greeting="Hola, bienvenidos a Personaliza tus Ideas."
+          timing={{ typeSpeed: 0.042, typeJitter: 0.025, typeHold: 0.45 }}
           label="TALLER GRÁFICO · SAN NICOLÁS & GRANADA, CALI"
           nav={HERO_NAV}
           headline={

@@ -809,8 +809,8 @@ const Navbar = ({ docked }: { docked: boolean }) => {
 
   return (
     <header className='nb-nav nb-gutter relative z-20'>
-      <div className='nb-nav-row flex items-center justify-between gap-4 sm:gap-8'>
-        <span className='shrink-0'>
+      <div className='nb-nav-row flex flex-wrap items-center justify-between gap-x-6 gap-y-2'>
+        <span className='min-w-0'>
           {docked && greeting && (
             <m.span
               layoutId='nb-greeting'
@@ -827,9 +827,9 @@ const Navbar = ({ docked }: { docked: boolean }) => {
           initial='hidden'
           animate={docked ? 'shown' : 'hidden'}
           variants={{ shown: { transition: { delayChildren: TIMING.nav, staggerChildren: TIMING.navStagger } } }}
-          className='overflow-x-auto no-scrollbar'
+          className='max-w-full overflow-x-auto no-scrollbar'
         >
-          <ul ref={listRef} className='flex items-center gap-4 sm:gap-7 lg:gap-9'>
+          <ul ref={listRef} className='flex items-center gap-4 sm:gap-6 lg:gap-7'>
             {nav.map(link => (
               <m.li
                 key={link.key}
